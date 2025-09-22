@@ -1,0 +1,13 @@
+streamlit
+speechrecognition
+pyaudio
+librosa
+pandas
+textblob
+matplotlib
+spacy
+openai-whisper
+torch 
+praat-parselmouth
+google-generativeai
+python-dotenv
